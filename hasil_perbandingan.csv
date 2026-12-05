@@ -1,0 +1,4 @@
+,Accuracy,Macro-Precision,Macro-Recall,Macro-F1,Recall S1,Recall S2,Recall S3,Recall S4,Std Recall
+Baseline,0.7981,0.1995,0.25,0.2219,0.0,1.0,0.0,0.0,0.5
+Random Forest,0.7105,0.3712,0.4184,0.3811,0.2231,0.7607,0.5933,0.0966,0.3106
+Gaussian NB,0.7451,0.3319,0.3378,0.319,0.2,0.8799,0.2425,0.029,0.3729

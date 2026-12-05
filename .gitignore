@@ -1,0 +1,7 @@
+US_Accidents_March23.csv
+us_accidents_sample_regen.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+Thumbs.db
+.DS_Store

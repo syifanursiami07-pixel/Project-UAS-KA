@@ -1,0 +1,47 @@
+kolom,keputusan
+ID,Tidak dipakai: Pengenal
+Source,Tidak dipakai: Pengenal
+Severity,Tidak dipakai: Target
+Start_Time,"Tidak dipakai: Diturunkan menjadi Hour, Month, Weekday"
+End_Time,Tidak dipakai: Bocor
+Start_Lat,Fitur
+Start_Lng,Fitur
+End_Lat,Tidak dipakai: Bocor
+End_Lng,Tidak dipakai: Bocor
+Distance(mi),Tidak dipakai: Bocor
+Description,Tidak dipakai: Teks bebas
+Street,Tidak dipakai: Kategori terlalu banyak
+City,Tidak dipakai: Kategori terlalu banyak
+County,Tidak dipakai: Kategori terlalu banyak
+State,Fitur
+Zipcode,Tidak dipakai: Kategori terlalu banyak
+Country,Tidak dipilih
+Timezone,Tidak dipilih
+Airport_Code,Tidak dipakai: Kategori terlalu banyak
+Weather_Timestamp,Tidak dipilih
+Temperature(F),Fitur
+Wind_Chill(F),Tidak dipakai: Banyak kosong
+Humidity(%),Fitur
+Pressure(in),Fitur
+Visibility(mi),Fitur
+Wind_Direction,Tidak dipilih
+Wind_Speed(mph),Fitur
+Precipitation(in),Fitur
+Weather_Condition,Fitur
+Amenity,Tidak dipilih
+Bump,Tidak dipilih
+Crossing,Fitur
+Give_Way,Tidak dipilih
+Junction,Fitur
+No_Exit,Tidak dipilih
+Railway,Fitur
+Roundabout,Tidak dipilih
+Station,Fitur
+Stop,Fitur
+Traffic_Calming,Tidak dipilih
+Traffic_Signal,Fitur
+Turning_Loop,Tidak dipilih
+Sunrise_Sunset,Fitur
+Civil_Twilight,Tidak dipilih
+Nautical_Twilight,Tidak dipilih
+Astronomical_Twilight,Tidak dipilih
